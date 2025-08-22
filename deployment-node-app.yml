@@ -1,0 +1,21 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: multi-container-single-pod
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: nodedb-app
+  template:
+    metadata:
+      labels:
+        app: nodedb-app
+    spec:
+      containers:
+      #container for the Node.js application
+      - name: nodedb-app
+        image: philippaul/node-mongo-db:02
+      # container for the MongoDB database
+      - name: mongodb
+        image: mongo:latest

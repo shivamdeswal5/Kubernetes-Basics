@@ -13,12 +13,9 @@ export default function Home() {
           height={38}
           priority
         />
-        <ol>
-          <li>
-            Get started by editing <code>src/app/page.tsx</code>.
-          </li>
-          <li>Save and see your changes instantly.</li>
-        </ol>
+        <p>
+          This is Kubernetes Demo Project V2
+        </p>
 
         <div className={styles.ctas}>
           <a
