@@ -16,16 +16,16 @@ spec:
         - name: node-app
           image: philippaul/node-mongo-db:04
           env:
-            - name: Mongo_HOST
+            - name: MONGO_HOST
               valueFrom:
                 configMapKeyRef:
                   name: mongo-config
-                  key: Mongo_HOST
-            - name: Mongo_PORT
+                  key: MONGO_HOST
+            - name: MONGO_PORT
               valueFrom:
                 configMapKeyRef:
                   name: mongo-config
-                  key: Mongo_PORT
+                  key: MONGO_PORT
 ---
 apiVersion: v1
 kind: Service
